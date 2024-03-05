@@ -1,3 +1,4 @@
+# colab link: https://colab.research.google.com/drive/1aWZv286x889Dff38ShAB2BaTmaQpBkWu
 # Garbage-Classifier
 Project Description:
 The Garbage Classification Project aims to develop a system that can classify different types of waste
